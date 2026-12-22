@@ -1,0 +1,14 @@
+{
+  "n_pairs": 300000,
+  "holdback_frac": 0.2,
+  "true_uplift_mean": 0.1527,
+  "naive_mean_w1": 0.156,
+  "neg_cells_w1": 0.0,
+  "rank_corr_w1": 0.9845,
+  "naive_mean_w7": -0.1228,
+  "neg_cells_w7": 0.67,
+  "rank_corr_w7": 0.7801,
+  "naive_mean_w14": -0.2664,
+  "neg_cells_w14": 0.77,
+  "rank_corr_w14": 0.713
+}
